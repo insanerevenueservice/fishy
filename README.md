@@ -1,1 +1,1 @@
-# fishy
+# fishy-game
